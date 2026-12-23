@@ -1,0 +1,54 @@
+#======================================================================
+# CRYSTAL DATA - CdTe/C2N_heterojunction
+# Based on: Y. Li et al., Phys. Chem. Chem. Phys. 27 (2025) 20199-20208
+#----------------------------------------------------------------------
+
+data_CdTe_C2N
+
+_chemical_name_common                  'CdTe/C2N_heterojunction'
+_cell_length_a                         8.21000
+_cell_length_b                         8.21000
+_cell_length_c                         25.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Cd1        1.0       0.333333      0.333333      0.440800     Biso  1.000000 Cd
+   Cd2        1.0       0.666667      0.000000      0.440800     Biso  1.000000 Cd
+   Cd3        1.0       0.000000      0.666667      0.440800     Biso  1.000000 Cd
+   Te1        1.0       0.333333      0.000000      0.440800     Biso  1.000000 Te
+   Te2        1.0       0.666667      0.666667      0.440800     Biso  1.000000 Te
+   Te3        1.0       0.000000      0.333333      0.440800     Biso  1.000000 Te
+   C1         1.0       0.840946      0.333333      0.559200     Biso  1.000000 C
+   C2         1.0       0.840946      0.507612      0.559200     Biso  1.000000 C
+   C3         1.0       0.666667      0.507612      0.559200     Biso  1.000000 C
+   C4         1.0       0.492388      0.333333      0.559200     Biso  1.000000 C
+   C5         1.0       0.492388      0.159054      0.559200     Biso  1.000000 C
+   C6         1.0       0.666667      0.159054      0.559200     Biso  1.000000 C
+   C7         1.0       0.507612      0.666667      0.559200     Biso  1.000000 C
+   C8         1.0       0.507612      0.840946      0.559200     Biso  1.000000 C
+   C9         1.0       0.333333      0.840946      0.559200     Biso  1.000000 C
+   C10        1.0       0.159054      0.666667      0.559200     Biso  1.000000 C
+   C11        1.0       0.159054      0.492388      0.559200     Biso  1.000000 C
+   C12        1.0       0.333333      0.492388      0.559200     Biso  1.000000 C
+   N1         1.0       0.329399      0.000000      0.559200     Biso  1.000000 N
+   N2         1.0       0.329399      0.329399      0.559200     Biso  1.000000 N
+   N3         1.0       0.000000      0.329399      0.559200     Biso  1.000000 N
+   N4         1.0       0.670601      0.000000      0.559200     Biso  1.000000 N
+   N5         1.0       0.670601      0.670601      0.559200     Biso  1.000000 N
+   N6         1.0       0.000000      0.670601      0.559200     Biso  1.000000 N
