@@ -1,0 +1,48 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'As In S  Sn'
+_cell_length_a                         7.360000
+_cell_length_b                         7.360000
+_cell_length_c                         25.888000
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      120.000000
+_cell_volume                           1214.464388
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_U_iso_or_equiv
+   _atom_site_type_symbol
+   As1        1.0    -0.000000     0.341468     0.590544    Uiso  ? As
+   As2        1.0     0.341468     0.000000     0.590544    Uiso  ? As
+   As3        1.0     0.682936     0.682936     0.590544    Uiso  ? As
+   In1        1.0    -0.000000     0.682936     0.613721    Uiso  ? In
+   In2        1.0     0.682936     0.000000     0.613721    Uiso  ? In
+   In3        1.0     0.341468     0.341468     0.613721    Uiso  ? In
+   S1         1.0     0.833333     0.666667     0.474660    Uiso  ? S
+   S2         1.0     0.833333     0.166667     0.474660    Uiso  ? S
+   S3         1.0     0.333333     0.666667     0.474660    Uiso  ? S
+   S4         1.0     0.333333     0.166667     0.474660    Uiso  ? S
+   S5         1.0     0.666667     0.333333     0.386279    Uiso  ? S
+   S6         1.0     0.166667     0.833333     0.386279    Uiso  ? S
+   S7         1.0     0.166667     0.333333     0.386279    Uiso  ? S
+   S8         1.0     0.666667     0.833333     0.386279    Uiso  ? S
+   Sn1        1.0     0.500000     0.500000     0.430470    Uiso  ? Sn
+   Sn2        1.0     0.500000     0.000000     0.430470    Uiso  ? Sn
+   Sn3        1.0     0.000000     0.500000     0.430470    Uiso  ? Sn
+   Sn4        1.0     0.000000     0.000000     0.430470    Uiso  ? Sn
