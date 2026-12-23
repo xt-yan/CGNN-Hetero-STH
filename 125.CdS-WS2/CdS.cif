@@ -1,0 +1,54 @@
+#======================================================================
+# CRYSTAL DATA - CdS_1D_nanowire_a12.63
+# Based on: M. Jiang et al., Mater. Today Commun. 35 (2023) 105991
+#----------------------------------------------------------------------
+
+data_CdS_1D
+
+_chemical_name_common                  'CdS_1D_nanowire_a12.63'
+_cell_length_a                         12.63000
+_cell_length_b                         12.63000
+_cell_length_c                         22.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   S1         1.0       0.298407      0.899204      0.399773     Biso  1.000000 S
+   Cd1        1.0       0.500000      0.166667      0.399773     Biso  1.000000 Cd
+   S2         1.0       0.701593      0.100796      0.399773     Biso  1.000000 S
+   Cd2        1.0       0.701593      0.267463      0.500000     Biso  1.000000 Cd
+   S3         1.0       0.701593      0.100796      0.600227     Biso  1.000000 S
+   Cd3        1.0       0.500000      0.166667      0.600227     Biso  1.000000 Cd
+   S4         1.0       0.298407      0.899204      0.600227     Biso  1.000000 S
+   Cd4        1.0       0.298407      0.065870      0.500000     Biso  1.000000 Cd
+   S5         1.0       0.298407      0.232537      0.399773     Biso  1.000000 S
+   Cd5        1.0       0.500000      0.500000      0.399773     Biso  1.000000 Cd
+   S6         1.0       0.701593      0.434130      0.399773     Biso  1.000000 S
+   Cd6        1.0       0.701593      0.600796      0.500000     Biso  1.000000 Cd
+   S7         1.0       0.701593      0.434130      0.600227     Biso  1.000000 S
+   Cd7        1.0       0.500000      0.500000      0.600227     Biso  1.000000 Cd
+   S8         1.0       0.298407      0.232537      0.600227     Biso  1.000000 S
+   Cd8        1.0       0.298407      0.399204      0.500000     Biso  1.000000 Cd
+   S9         1.0       0.298407      0.565870      0.399773     Biso  1.000000 S
+   Cd9        1.0       0.500000      0.833333      0.399773     Biso  1.000000 Cd
+   S10        1.0       0.701593      0.767463      0.399773     Biso  1.000000 S
+   Cd10       1.0       0.701593      0.934130      0.500000     Biso  1.000000 Cd
+   S11        1.0       0.701593      0.767463      0.600227     Biso  1.000000 S
+   Cd11       1.0       0.500000      0.833333      0.600227     Biso  1.000000 Cd
+   S12        1.0       0.298407      0.565870      0.600227     Biso  1.000000 S
+   Cd12       1.0       0.298407      0.732537      0.500000     Biso  1.000000 Cd

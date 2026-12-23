@@ -1,0 +1,44 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'Ge P  S '
+_cell_length_a                         6.304665
+_cell_length_b                         6.304665
+_cell_length_c                         25.520000
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      120.000000
+_cell_volume                           878.487026
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_U_iso_or_equiv
+   _atom_site_type_symbol
+   Ge1        1.0     0.333333     0.333334     0.391850    Uiso  ? Ge
+   Ge2        1.0     0.666667     0.000000     0.391850    Uiso  ? Ge
+   Ge3        1.0    -0.000000     0.666667     0.391850    Uiso  ? Ge
+   P1         1.0     0.333333     1.000000     0.559561    Uiso  ? P
+   P2         1.0     0.500000     0.833333     0.608150    Uiso  ? P
+   P3         1.0     0.333333     0.500000     0.559561    Uiso  ? P
+   P4         1.0     0.500000     0.333333     0.608150    Uiso  ? P
+   P5         1.0     0.833333     1.000000     0.559561    Uiso  ? P
+   P6         1.0     0.000000     0.833333     0.608150    Uiso  ? P
+   P7         1.0     0.833333     0.500000     0.559561    Uiso  ? P
+   P8         1.0     0.000000     0.333333     0.608150    Uiso  ? P
+   S1         1.0     0.333333     1.000000     0.442006    Uiso  ? S
+   S2         1.0     0.666667     0.666666     0.442006    Uiso  ? S
+   S3         1.0    -0.000000     0.333333     0.442006    Uiso  ? S

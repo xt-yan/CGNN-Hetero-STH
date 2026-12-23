@@ -1,0 +1,50 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'As Ga P  Se'
+_cell_length_a                         6.920000
+_cell_length_b                         6.919970
+_cell_length_c                         29.200001
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      120.000137
+_cell_volume                           1210.941621
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_U_iso_or_equiv
+   _atom_site_type_symbol
+   As1        1.0     0.166666     0.333333     0.342466    Uiso  ? As
+   As2        1.0     0.166666     0.833333     0.342466    Uiso  ? As
+   As3        1.0     0.666667     0.333333     0.342466    Uiso  ? As
+   As4        1.0     0.666667     0.833333     0.342466    Uiso  ? As
+   Ga1        1.0     0.666667     0.333333     0.616438    Uiso  ? Ga
+   Ga2        1.0     0.666667     0.333333     0.534247    Uiso  ? Ga
+   Ga3        1.0     0.333333     0.666667     0.616438    Uiso  ? Ga
+   Ga4        1.0     0.333333     0.666667     0.534247    Uiso  ? Ga
+   Ga5        1.0     0.000000     1.000000     0.616438    Uiso  ? Ga
+   Ga6        1.0     0.000000     1.000000     0.534247    Uiso  ? Ga
+   P1         1.0     0.833333     0.666667     0.390411    Uiso  ? P
+   P2         1.0     0.833333     0.166666     0.390411    Uiso  ? P
+   P3         1.0     0.333333     0.666667     0.390411    Uiso  ? P
+   P4         1.0     0.333333     0.166666     0.390411    Uiso  ? P
+   Se1        1.0     0.666667     0.999999     0.493151    Uiso  ? Se
+   Se2        1.0     0.000000     0.666666     0.493151    Uiso  ? Se
+   Se3        1.0     0.000000     0.666666     0.657534    Uiso  ? Se
+   Se4        1.0     0.333333     0.333333     0.493151    Uiso  ? Se
+   Se5        1.0     0.333333     0.333333     0.657534    Uiso  ? Se
+   Se6        1.0     0.666667     0.999999     0.657534    Uiso  ? Se
