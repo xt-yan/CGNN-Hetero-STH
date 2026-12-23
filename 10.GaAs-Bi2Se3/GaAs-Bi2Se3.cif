@@ -1,0 +1,37 @@
+#======================================================================
+# CRYSTAL DATA - GaAs/Bi2Se3 Heterostructure (Most Stable A5 Configuration)
+# Based on: Z. Ma et al., Int. J. Hydrogen Energy 100 (2025) 768-778
+#----------------------------------------------------------------------
+
+data_GaAs_Bi2Se3_A5
+
+_chemical_name_common                  'GaAs/Bi2Se3_A5_heterostructure'
+_cell_length_a                         4.11000
+_cell_length_b                         4.11000
+_cell_length_c                         30.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Bi1        1.0       0.666667      0.333333      0.389050     Biso  1.000000 Bi
+   Bi2        1.0       0.000000      0.000000      0.493717     Biso  1.000000 Bi
+   Se1        1.0       0.000000      0.000000      0.336717     Biso  1.000000 Se
+   Se2        1.0       0.333333      0.666667      0.441383     Biso  1.000000 Se
+   Se3        1.0       0.666667      0.333333      0.546050     Biso  1.000000 Se
+   Ga1        1.0       0.666667      0.333333      0.663283     Biso  1.000000 Ga
+   As1        1.0       0.000000      0.000000      0.643950     Biso  1.000000 As

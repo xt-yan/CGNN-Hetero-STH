@@ -1,0 +1,48 @@
+#======================================================================
+# CRYSTAL DATA - AlSb/ZrS2_H6_heterojunction
+# Based on: L. Luan et al., Int. J. Hydrogen Energy 51 (2024) 1242-1255
+#----------------------------------------------------------------------
+
+data_AlSb_ZrS2_H6
+
+_chemical_name_common                  'AlSb/ZrS2_H6_heterojunction'
+_cell_length_a                         7.42000
+_cell_length_b                         7.42000
+_cell_length_c                         28.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Al1        1.0       0.000000      0.833333      0.376273     Biso  1.000000 Al
+   Al2        1.0       0.333333      0.500000      0.376273     Biso  1.000000 Al
+   Al3        1.0       0.666667      0.166667      0.376273     Biso  1.000000 Al
+   Sb1        1.0       0.000000      0.500000      0.401078     Biso  1.000000 Sb
+   Sb2        1.0       0.333333      0.166667      0.401078     Biso  1.000000 Sb
+   Sb3        1.0       0.666667      0.833333      0.401078     Biso  1.000000 Sb
+   Zr1        1.0       0.000000      0.000000      0.573331     Biso  1.000000 Zr
+   Zr2        1.0       0.000000      0.500000      0.573331     Biso  1.000000 Zr
+   Zr3        1.0       0.500000      0.000000      0.573331     Biso  1.000000 Zr
+   Zr4        1.0       0.500000      0.500000      0.573331     Biso  1.000000 Zr
+   S1         1.0       0.166667      0.333333      0.623727     Biso  1.000000 S
+   S2         1.0       0.166667      0.833333      0.623727     Biso  1.000000 S
+   S3         1.0       0.666667      0.333333      0.623727     Biso  1.000000 S
+   S4         1.0       0.666667      0.833333      0.623727     Biso  1.000000 S
+   S5         1.0       0.333333      0.166667      0.522935     Biso  1.000000 S
+   S6         1.0       0.333333      0.666667      0.522935     Biso  1.000000 S
+   S7         1.0       0.833333      0.166667      0.522935     Biso  1.000000 S
+   S8         1.0       0.833333      0.666667      0.522935     Biso  1.000000 S

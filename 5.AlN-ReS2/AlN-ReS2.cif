@@ -1,0 +1,52 @@
+#======================================================================
+
+# CRYSTAL DATA
+
+#----------------------------------------------------------------------
+
+data_VESTA_phase_1
+
+
+_chemical_name_common                  'AlN/ReS2 heterojunction CC-stacking (c'
+_cell_length_a                         6.32000
+_cell_length_b                         6.38000
+_cell_length_c                         22.00000
+_cell_angle_alpha                      90
+_cell_angle_beta                       90
+_cell_angle_gamma                      118.90000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Al1        1.0     0.416667      0.583333      0.626591     Biso  1.000000 Al
+   Al2        1.0     0.416667      0.083333      0.626591     Biso  1.000000 Al
+   Al3        1.0     0.916667      0.583333      0.626591     Biso  1.000000 Al
+   Al4        1.0     0.916667      0.083333      0.626591     Biso  1.000000 Al
+   N1         1.0     0.583333      0.416667      0.626591     Biso  1.000000 N
+   N2         1.0     0.583333      0.916667      0.626591     Biso  1.000000 N
+   N3         1.0     0.083333      0.416667      0.626591     Biso  1.000000 N
+   N4         1.0     0.083333      0.916667      0.626591     Biso  1.000000 N
+   Re1        1.0     0.724350      0.280772      0.441591     Biso  1.000000 Re
+   Re2        1.0     0.290601      0.295722      0.441591     Biso  1.000000 Re
+   Re3        1.0     0.709399      0.704278      0.441591     Biso  1.000000 Re
+   Re4        1.0     0.275650      0.719228      0.441591     Biso  1.000000 Re
+   S1         1.0     0.416667      0.583333      0.509773     Biso  1.000000 S
+   S2         1.0     0.916667      0.583333      0.509773     Biso  1.000000 S
+   S3         1.0     0.416667      0.083333      0.509773     Biso  1.000000 S
+   S4         1.0     0.916667      0.083333      0.509773     Biso  1.000000 S
+   S5         1.0     0.583333      0.416667      0.373409     Biso  1.000000 S
+   S6         1.0     0.083333      0.416667      0.373409     Biso  1.000000 S
+   S7         1.0     0.583333      0.916667      0.373409     Biso  1.000000 S
+   S8         1.0     0.083333      0.916667      0.373409     Biso  1.000000 S
