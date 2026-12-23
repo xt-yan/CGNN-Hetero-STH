@@ -1,0 +1,50 @@
+#======================================================================
+# CRYSTAL DATA - ZnO/InS_C1_heterostructure
+# Based on: S. Zhang et al., Eur. Phys. J. B 99 (2026) 18
+#----------------------------------------------------------------------
+
+data_ZnO_InS
+
+_chemical_name_common                  'ZnO/InS_C1_heterostructure'
+_cell_length_a                         6.64000
+_cell_length_b                         6.64000
+_cell_length_c                         29.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   In1        1.0       0.000000      0.000000      0.495345     Biso  1.000000 In
+   In2        1.0       0.333333      0.666667      0.495345     Biso  1.000000 In
+   In3        1.0       0.666667      0.333333      0.495345     Biso  1.000000 In
+   In4        1.0       0.000000      0.000000      0.398448     Biso  1.000000 In
+   In5        1.0       0.333333      0.666667      0.398448     Biso  1.000000 In
+   In6        1.0       0.666667      0.333333      0.398448     Biso  1.000000 In
+   S1         1.0       0.333333      0.333333      0.538314     Biso  1.000000 S
+   S2         1.0       0.666667      0.000000      0.538314     Biso  1.000000 S
+   S3         1.0       0.000000      0.666667      0.538314     Biso  1.000000 S
+   S4         1.0       0.333333      0.333333      0.355479     Biso  1.000000 S
+   S5         1.0       0.666667      0.000000      0.355479     Biso  1.000000 S
+   S6         1.0       0.000000      0.666667      0.355479     Biso  1.000000 S
+   Zn1        1.0       0.166667      0.333333      0.644521     Biso  1.000000 Zn
+   Zn2        1.0       0.166667      0.833333      0.644521     Biso  1.000000 Zn
+   Zn3        1.0       0.666667      0.333333      0.644521     Biso  1.000000 Zn
+   Zn4        1.0       0.666667      0.833333      0.644521     Biso  1.000000 Zn
+   O1         1.0       0.333333      0.166667      0.644521     Biso  1.000000 O
+   O2         1.0       0.333333      0.666667      0.644521     Biso  1.000000 O
+   O3         1.0       0.833333      0.166667      0.644521     Biso  1.000000 O
+   O4         1.0       0.833333      0.666667      0.644521     Biso  1.000000 O

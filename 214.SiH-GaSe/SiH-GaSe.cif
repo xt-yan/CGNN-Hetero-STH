@@ -1,0 +1,38 @@
+#======================================================================
+# CRYSTAL DATA - SiH/GaSe_ConfigV_heterojunction
+# Based on: Z. Yang et al., Int. J. Hydrogen Energy 47 (2022) 31295-31308
+#----------------------------------------------------------------------
+
+data_SiH_GaSe
+
+_chemical_name_common                  'SiH/GaSe_ConfigV_heterojunction'
+_cell_length_a                         3.85500
+_cell_length_b                         3.85500
+_cell_length_c                         32.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Si1        1.0       0.333333      0.666667      0.404311     Biso  1.000000 Si
+   Si2        1.0       0.666667      0.333333      0.379974     Biso  1.000000 Si
+   H1         1.0       0.333333      0.666667      0.451217     Biso  1.000000 H
+   H2         1.0       0.666667      0.333333      0.333068     Biso  1.000000 H
+   Ga1        1.0       0.666667      0.333333      0.632746     Biso  1.000000 Ga
+   Ga2        1.0       0.666667      0.333333      0.555465     Biso  1.000000 Ga
+   Se1        1.0       0.000000      0.000000      0.666932     Biso  1.000000 Se
+   Se2        1.0       0.000000      0.000000      0.521279     Biso  1.000000 Se

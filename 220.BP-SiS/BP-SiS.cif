@@ -1,0 +1,34 @@
+#======================================================================
+# CRYSTAL DATA - BP-SiS_stacking-b
+# Based on: S. Ahmad et al., Nanoscale Adv. 5 (2023) 4598-4608
+#----------------------------------------------------------------------
+
+data_BP_SiS
+
+_chemical_name_common                  'BP-SiS_stacking-b'
+_cell_length_a                         3.25000
+_cell_length_b                         3.25000
+_cell_length_c                         30.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Si1        1.0       0.333333      0.666667      0.468580     Biso  1.000000 Si
+   S1         1.0       0.666667      0.333333      0.421420     Biso  1.000000 S
+   B1         1.0       0.333333      0.666667      0.578580     Biso  1.000000 B
+   P1         1.0       0.666667      0.333333      0.578580     Biso  1.000000 P

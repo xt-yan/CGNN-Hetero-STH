@@ -1,0 +1,48 @@
+#======================================================================
+# CRYSTAL DATA - CdO/MoS2_H1_heterostructure
+# Based on: Z.-H. Yan et al., Thin Solid Films 764 (2023) 139626
+#----------------------------------------------------------------------
+
+data_CdO_MoS2
+
+_chemical_name_common                  'CdO/MoS2_H1_heterostructure'
+_cell_length_a                         6.33000
+_cell_length_b                         6.33000
+_cell_length_c                         27.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Mo1        1.0       0.166667      0.333333      0.443519     Biso  1.000000 Mo
+   Mo2        1.0       0.166667      0.833333      0.443519     Biso  1.000000 Mo
+   Mo3        1.0       0.666667      0.333333      0.443519     Biso  1.000000 Mo
+   Mo4        1.0       0.666667      0.833333      0.443519     Biso  1.000000 Mo
+   S1         1.0       0.333333      0.166667      0.501146     Biso  1.000000 S
+   S2         1.0       0.333333      0.666667      0.501146     Biso  1.000000 S
+   S3         1.0       0.833333      0.166667      0.501146     Biso  1.000000 S
+   S4         1.0       0.833333      0.666667      0.501146     Biso  1.000000 S
+   S5         1.0       0.333333      0.166667      0.385891     Biso  1.000000 S
+   S6         1.0       0.333333      0.666667      0.385891     Biso  1.000000 S
+   S7         1.0       0.833333      0.166667      0.385891     Biso  1.000000 S
+   S8         1.0       0.833333      0.666667      0.385891     Biso  1.000000 S
+   Cd1        1.0       0.333333      0.333333      0.614109     Biso  1.000000 Cd
+   Cd2        1.0       0.666667      0.000000      0.614109     Biso  1.000000 Cd
+   Cd3        1.0       0.000000      0.666667      0.614109     Biso  1.000000 Cd
+   O1         1.0       0.333333      0.000000      0.614109     Biso  1.000000 O
+   O2         1.0       0.666667      0.666667      0.614109     Biso  1.000000 O
+   O3         1.0       0.000000      0.333333      0.614109     Biso  1.000000 O
