@@ -1,0 +1,54 @@
+#======================================================================
+# CRYSTAL DATA - MoTe2/SnS2_H1_heterostructure
+# Based on: H.-R. Zhu et al., Micro and Nanostructures 207 (2025) 208270
+#----------------------------------------------------------------------
+
+data_MoTe2_SnS2_H1
+
+_chemical_name_common                  'MoTe2/SnS2_H1_heterostructure'
+_cell_length_a                         7.16200
+_cell_length_b                         7.16200
+_cell_length_c                         35.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Mo1        1.0       0.000000      0.000000      0.414153     Biso  1.000000 Mo
+   Mo2        1.0       0.000000      0.500000      0.414153     Biso  1.000000 Mo
+   Mo3        1.0       0.500000      0.000000      0.414153     Biso  1.000000 Mo
+   Mo4        1.0       0.500000      0.500000      0.414153     Biso  1.000000 Mo
+   Te1        1.0       0.166667      0.333333      0.465265     Biso  1.000000 Te
+   Te2        1.0       0.166667      0.833333      0.465265     Biso  1.000000 Te
+   Te3        1.0       0.666667      0.333333      0.465265     Biso  1.000000 Te
+   Te4        1.0       0.666667      0.833333      0.465265     Biso  1.000000 Te
+   Te5        1.0       0.166667      0.333333      0.363041     Biso  1.000000 Te
+   Te6        1.0       0.166667      0.833333      0.363041     Biso  1.000000 Te
+   Te7        1.0       0.666667      0.333333      0.363041     Biso  1.000000 Te
+   Te8        1.0       0.666667      0.833333      0.363041     Biso  1.000000 Te
+   Sn1        1.0       0.333333      0.166667      0.593826     Biso  1.000000 Sn
+   Sn2        1.0       0.333333      0.666667      0.593826     Biso  1.000000 Sn
+   Sn3        1.0       0.833333      0.166667      0.593826     Biso  1.000000 Sn
+   Sn4        1.0       0.833333      0.666667      0.593826     Biso  1.000000 Sn
+   S1         1.0       0.166667      0.333333      0.636959     Biso  1.000000 S
+   S2         1.0       0.166667      0.833333      0.636959     Biso  1.000000 S
+   S3         1.0       0.666667      0.333333      0.636959     Biso  1.000000 S
+   S4         1.0       0.666667      0.833333      0.636959     Biso  1.000000 S
+   S5         1.0       0.000000      0.000000      0.550693     Biso  1.000000 S
+   S6         1.0       0.000000      0.500000      0.550693     Biso  1.000000 S
+   S7         1.0       0.500000      0.000000      0.550693     Biso  1.000000 S
+   S8         1.0       0.500000      0.500000      0.550693     Biso  1.000000 S

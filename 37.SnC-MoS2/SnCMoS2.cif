@@ -1,0 +1,48 @@
+#======================================================================
+# CRYSTAL DATA - SnC/MoS2_H1_heterojunction
+# Based on: Y. Zhang et al., Micro and Nanostructures 208 (2025) 208361
+#----------------------------------------------------------------------
+
+data_SnC_MoS2_H1
+
+_chemical_name_common                  'SnC/MoS2_H1_heterojunction'
+_cell_length_a                         6.26700
+_cell_length_b                         6.26700
+_cell_length_c                         30.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Sn1        1.0       0.333333      0.333333      0.393700     Biso  1.000000 Sn
+   Sn2        1.0       0.666667      0.000000      0.393700     Biso  1.000000 Sn
+   Sn3        1.0       0.000000      0.666667      0.393700     Biso  1.000000 Sn
+   C1         1.0       0.333333      0.000000      0.393700     Biso  1.000000 C
+   C2         1.0       0.666667      0.666667      0.393700     Biso  1.000000 C
+   C3         1.0       0.000000      0.333333      0.393700     Biso  1.000000 C
+   Mo1        1.0       0.166667      0.333333      0.553833     Biso  1.000000 Mo
+   Mo2        1.0       0.166667      0.833333      0.553833     Biso  1.000000 Mo
+   Mo3        1.0       0.666667      0.333333      0.553833     Biso  1.000000 Mo
+   Mo4        1.0       0.666667      0.833333      0.553833     Biso  1.000000 Mo
+   S1         1.0       0.333333      0.166667      0.606300     Biso  1.000000 S
+   S2         1.0       0.333333      0.666667      0.606300     Biso  1.000000 S
+   S3         1.0       0.833333      0.166667      0.606300     Biso  1.000000 S
+   S4         1.0       0.833333      0.666667      0.606300     Biso  1.000000 S
+   S5         1.0       0.333333      0.166667      0.501367     Biso  1.000000 S
+   S6         1.0       0.333333      0.666667      0.501367     Biso  1.000000 S
+   S7         1.0       0.833333      0.166667      0.501367     Biso  1.000000 S
+   S8         1.0       0.833333      0.666667      0.501367     Biso  1.000000 S

@@ -1,0 +1,32 @@
+#======================================================================
+# CRYSTAL DATA - GaAs_monolayer_buckled
+# Based on: X. Tan et al., Mater. Sci. Semicond. Process. 167 (2023) 107779
+#----------------------------------------------------------------------
+
+data_GaAs
+
+_chemical_name_common                  'GaAs_monolayer_buckled'
+_cell_length_a                         4.05000
+_cell_length_b                         4.05000
+_cell_length_c                         25.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Ga1        1.0       0.333333      0.666667      0.511672     Biso  1.000000 Ga
+   As1        1.0       0.666667      0.333333      0.488328     Biso  1.000000 As

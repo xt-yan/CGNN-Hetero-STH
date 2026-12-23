@@ -1,0 +1,47 @@
+#======================================================================
+# CRYSTAL DATA - SiC/PtSe2_H1_heterostructure
+# Based on: J.-H. Li et al., Micro and Nanostructures 195 (2024) 207953
+#----------------------------------------------------------------------
+
+data_SiC_PtSe2_H1
+
+_chemical_name_common                  'SiC/PtSe2_H1_heterostructure'
+_cell_length_a                         6.12400
+_cell_length_b                         6.12400
+_cell_length_c                         31.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Si1        1.0       0.166667      0.333333      0.401424     Biso  1.000000 Si
+   Si2        1.0       0.166667      0.833333      0.401424     Biso  1.000000 Si
+   Si3        1.0       0.666667      0.333333      0.401424     Biso  1.000000 Si
+   Si4        1.0       0.666667      0.833333      0.401424     Biso  1.000000 Si
+   C1         1.0       0.333333      0.166667      0.401424     Biso  1.000000 C
+   C2         1.0       0.333333      0.666667      0.401424     Biso  1.000000 C
+   C3         1.0       0.833333      0.166667      0.401424     Biso  1.000000 C
+   C4         1.0       0.833333      0.666667      0.401424     Biso  1.000000 C
+   Pt1        1.0       0.000000      0.000000      0.552581     Biso  1.000000 Pt
+   Pt2        1.0       0.333333      0.666667      0.552581     Biso  1.000000 Pt
+   Pt3        1.0       0.666667      0.333333      0.552581     Biso  1.000000 Pt
+   Se1        1.0       0.333333      0.333333      0.598576     Biso  1.000000 Se
+   Se2        1.0       0.666667      0.000000      0.598576     Biso  1.000000 Se
+   Se3        1.0       0.000000      0.666667      0.598576     Biso  1.000000 Se
+   Se4        1.0       0.333333      0.000000      0.506585     Biso  1.000000 Se
+   Se5        1.0       0.666667      0.666667      0.506585     Biso  1.000000 Se
+   Se6        1.0       0.000000      0.333333      0.506585     Biso  1.000000 Se
