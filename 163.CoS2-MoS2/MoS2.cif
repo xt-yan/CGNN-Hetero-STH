@@ -1,0 +1,36 @@
+#======================================================================
+# CRYSTAL DATA - 1T-MoS2_orth_monolayer
+# Based on: Y.-B. Cao et al., Mol. Catal. 570 (2025) 114654 [Standard DFT Pyrite CoS2(100)/1T-MoS2(001)]
+#----------------------------------------------------------------------
+
+data_1T_MoS2
+
+_chemical_name_common                  '1T-MoS2_orth_monolayer'
+_cell_length_a                         3.18000
+_cell_length_b                         5.50800
+_cell_length_c                         20.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      90.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Mo1        1.0       0.000000      0.000000      0.500000     Biso  1.000000 Mo
+   Mo2        1.0       0.500000      0.500000      0.500000     Biso  1.000000 Mo
+   S1         1.0       0.500000      0.166667      0.578000     Biso  1.000000 S
+   S2         1.0       0.000000      0.666667      0.578000     Biso  1.000000 S
+   S3         1.0       0.000000      0.333333      0.422000     Biso  1.000000 S
+   S4         1.0       0.500000      0.833333      0.422000     Biso  1.000000 S

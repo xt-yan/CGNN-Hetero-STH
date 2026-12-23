@@ -1,0 +1,36 @@
+#======================================================================
+# CRYSTAL DATA - Anatase_TiO2_001_slab
+# Based on: Z. Tang et al., J. Alloys Compd. 1010 (2025) 177752 [Standard DFT Ag2S(100)/TiO2(001) model]
+#----------------------------------------------------------------------
+
+data_TiO2_001
+
+_chemical_name_common                  'Anatase_TiO2_001_slab'
+_cell_length_a                         3.78500
+_cell_length_b                         3.78500
+_cell_length_c                         22.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      90.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   O1         1.0       0.500000      0.250000      0.356000     Biso  1.000000 O
+   Ti1        1.0       0.500000      0.250000      0.445951     Biso  1.000000 Ti
+   O2         1.0       0.000000      0.250000      0.464114     Biso  1.000000 O
+   O3         1.0       0.500000      0.250000      0.535901     Biso  1.000000 O
+   Ti2        1.0       0.000000      0.250000      0.554064     Biso  1.000000 Ti
+   O4         1.0       0.000000      0.250000      0.644015     Biso  1.000000 O

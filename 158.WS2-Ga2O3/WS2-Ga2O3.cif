@@ -1,0 +1,24 @@
+data_WS2-Ga2O3
+_audit_creation_method   'Generated from DFT literature parameters'
+_cell_length_a           3.115000
+_cell_length_b           3.115000
+_cell_length_c           28.000000
+_cell_angle_alpha        90.0000
+_cell_angle_beta         90.0000
+_cell_angle_gamma        120.0000
+_symmetry_space_group_name_H-M   'P 1'
+_symmetry_Int_Tables_number      1
+loop_
+  _atom_site_label
+  _atom_site_type_symbol
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  O1     O      0.00000000   0.00000000   0.28571429
+  Ga1    Ga     0.33333333   0.66666667   0.32500000
+  O2     O      0.66666667   0.33333333   0.36607143
+  Ga2    Ga     0.00000000   0.00000000   0.40714286
+  O3     O      0.33333333   0.66666667   0.44642857
+  S1     S      0.00000000   0.00000000   0.54678571
+  W1     W      0.33333333   0.66666667   0.60250000
+  S2     S      0.00000000   0.00000000   0.65821429
