@@ -1,0 +1,35 @@
+#======================================================================
+# CRYSTAL DATA - FE-ZB_Ga2O3_monolayer_a3.02
+# Based on: H. Chen et al., Nanoscale 14 (2022) 5551-5560
+#----------------------------------------------------------------------
+
+data_Ga2O3
+
+_chemical_name_common                  'FE-ZB_Ga2O3_monolayer_a3.02'
+_cell_length_a                         3.02000
+_cell_length_b                         3.02000
+_cell_length_c                         26.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   O1         1.0       0.666667      0.333333      0.388462     Biso  1.000000 O
+   Ga1        1.0       0.000000      0.000000      0.432692     Biso  1.000000 Ga
+   O2         1.0       0.333333      0.666667      0.490385     Biso  1.000000 O
+   Ga2        1.0       0.333333      0.666667      0.567308     Biso  1.000000 Ga
+   O3         1.0       0.666667      0.333333      0.611538     Biso  1.000000 O
