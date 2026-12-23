@@ -1,0 +1,38 @@
+#======================================================================
+# CRYSTAL DATA - beta-SnSe_orth_a3.89_b6.21
+# Based on: L. He et al., Mater. Today Commun. 38 (2024) 108127
+#----------------------------------------------------------------------
+
+data_beta_SnSe
+
+_chemical_name_common                  'beta-SnSe_orth_a3.89_b6.21'
+_cell_length_a                         3.89000
+_cell_length_b                         6.21000
+_cell_length_c                         28.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      90.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Sn1        1.0       0.250000      0.120000      0.546429     Biso  1.000000 Sn
+   Se1        1.0       0.250000      0.420000      0.546429     Biso  1.000000 Se
+   Sn2        1.0       0.750000      0.620000      0.453571     Biso  1.000000 Sn
+   Se2        1.0       0.750000      0.920000      0.453571     Biso  1.000000 Se
+   Sn3        1.0       0.750000      0.420000      0.546429     Biso  1.000000 Sn
+   Se3        1.0       0.750000      0.120000      0.546429     Biso  1.000000 Se
+   Sn4        1.0       0.250000      0.920000      0.453571     Biso  1.000000 Sn
+   Se4        1.0       0.250000      0.620000      0.453571     Biso  1.000000 Se

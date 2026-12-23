@@ -1,0 +1,48 @@
+#======================================================================
+# CRYSTAL DATA - PG/SiP2_AA_heterostructure
+# Based on: W.X. Zhang et al., Appl. Surf. Sci. 608 (2023) 155106
+#----------------------------------------------------------------------
+
+data_PG_SiP2
+
+_chemical_name_common                  'PG/SiP2_AA_heterostructure'
+_cell_length_a                         5.00000
+_cell_length_b                         5.00000
+_cell_length_c                         25.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      90.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Si1        1.0       0.000000      0.000000      0.412000     Biso  1.000000 Si
+   Si2        1.0       0.500000      0.500000      0.412000     Biso  1.000000 Si
+   P1         1.0       0.140000      0.360000      0.456000     Biso  1.000000 P
+   P2         1.0       0.860000      0.640000      0.456000     Biso  1.000000 P
+   P3         1.0       0.360000      0.860000      0.368000     Biso  1.000000 P
+   P4         1.0       0.640000      0.140000      0.368000     Biso  1.000000 P
+   C1         1.0       0.000000      0.000000      0.608000     Biso  1.000000 C
+   C2         1.0       0.500000      0.000000      0.608000     Biso  1.000000 C
+   C3         1.0       0.250000      0.110000      0.632000     Biso  1.000000 C
+   C4         1.0       0.750000      0.890000      0.632000     Biso  1.000000 C
+   C5         1.0       0.610000      0.250000      0.584000     Biso  1.000000 C
+   C6         1.0       0.390000      0.750000      0.584000     Biso  1.000000 C
+   C7         1.0       0.500000      0.500000      0.608000     Biso  1.000000 C
+   C8         1.0       0.000000      0.500000      0.608000     Biso  1.000000 C
+   C9         1.0       0.750000      0.610000      0.632000     Biso  1.000000 C
+   C10        1.0       0.250000      0.390000      0.632000     Biso  1.000000 C
+   C11        1.0       0.110000      0.750000      0.584000     Biso  1.000000 C
+   C12        1.0       0.890000      0.250000      0.584000     Biso  1.000000 C
