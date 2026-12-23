@@ -1,0 +1,44 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'C  In P  Sn'
+_cell_length_a                         7.204000
+_cell_length_b                         7.204002
+_cell_length_c                         23.525000
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      119.999992
+_cell_volume                           1057.323325
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_U_iso_or_equiv
+   _atom_site_type_symbol
+   C1         1.0     0.333333     0.166667     0.425080    Uiso  ? C
+   C2         1.0     0.333333     0.666667     0.425080    Uiso  ? C
+   C3         1.0     0.833333     0.166667     0.425080    Uiso  ? C
+   C4         1.0     0.833333     0.666667     0.425080    Uiso  ? C
+   In1        1.0     0.312237     0.312237     0.552604    Uiso  ? In
+   In2        1.0     0.624474     0.000000     0.552604    Uiso  ? In
+   In3        1.0     1.000000     0.624474     0.552604    Uiso  ? In
+   P1         1.0     0.312237     0.000000     0.574920    Uiso  ? P
+   P2         1.0     0.624474     0.624474     0.574920    Uiso  ? P
+   P3         1.0    -0.000000     0.312237     0.574920    Uiso  ? P
+   Sn1        1.0     0.166667     0.333333     0.425080    Uiso  ? Sn
+   Sn2        1.0     0.166667     0.833333     0.425080    Uiso  ? Sn
+   Sn3        1.0     0.666667     0.333333     0.425080    Uiso  ? Sn
+   Sn4        1.0     0.666667     0.833333     0.425080    Uiso  ? Sn

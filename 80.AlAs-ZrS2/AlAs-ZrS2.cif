@@ -1,0 +1,48 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'Al As S  Zr'
+_cell_length_a                         7.302000
+_cell_length_b                         7.301998
+_cell_length_c                         26.315001
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      120.000008
+_cell_volume                           1215.115416
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_U_iso_or_equiv
+   _atom_site_type_symbol
+   Al1        1.0     0.000000     0.641553     0.603078    Uiso  ? Al
+   Al2        1.0     0.641553     0.000000     0.603078    Uiso  ? Al
+   Al3        1.0     0.320777     0.320777     0.603078    Uiso  ? Al
+   As1        1.0     0.000000     0.320777     0.619989    Uiso  ? As
+   As2        1.0     0.320777     0.000000     0.619989    Uiso  ? As
+   As3        1.0     0.641553     0.641553     0.619989    Uiso  ? As
+   S1         1.0     0.833333     0.666667     0.380011    Uiso  ? S
+   S2         1.0     0.833333     0.166667     0.380011    Uiso  ? S
+   S3         1.0     0.333333     0.666667     0.380011    Uiso  ? S
+   S4         1.0     0.333333     0.166667     0.380011    Uiso  ? S
+   S5         1.0     0.666667     0.333333     0.489075    Uiso  ? S
+   S6         1.0     0.166667     0.833333     0.489075    Uiso  ? S
+   S7         1.0     0.166667     0.333333     0.489075    Uiso  ? S
+   S8         1.0     0.666667     0.833333     0.489075    Uiso  ? S
+   Zr1        1.0     0.500000     0.500000     0.434543    Uiso  ? Zr
+   Zr2        1.0     0.500000     0.000000     0.434543    Uiso  ? Zr
+   Zr3        1.0     0.000000     0.500000     0.434543    Uiso  ? Zr
+   Zr4        1.0     0.000000     0.000000     0.434543    Uiso  ? Zr
