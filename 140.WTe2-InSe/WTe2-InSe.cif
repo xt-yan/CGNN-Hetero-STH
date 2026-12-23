@@ -1,0 +1,54 @@
+#======================================================================
+# CRYSTAL DATA - WTe2/InSe_stacking-II_heterostructure
+# Based on: R. Xiong et al., Catal. Sci. Technol. 12 (2022) 3272-3280
+#----------------------------------------------------------------------
+
+data_WTe2_InSe
+
+_chemical_name_common                  'WTe2/InSe_stacking-II_heterostructure'
+_cell_length_a                         7.03000
+_cell_length_b                         7.03000
+_cell_length_c                         48.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   In1        1.0       0.000000      0.000000      0.453938     Biso  1.000000 In
+   In2        1.0       0.333333      0.666667      0.453938     Biso  1.000000 In
+   In3        1.0       0.666667      0.333333      0.453938     Biso  1.000000 In
+   In4        1.0       0.000000      0.000000      0.395396     Biso  1.000000 In
+   In5        1.0       0.333333      0.666667      0.395396     Biso  1.000000 In
+   In6        1.0       0.666667      0.333333      0.395396     Biso  1.000000 In
+   Se1        1.0       0.333333      0.333333      0.481458     Biso  1.000000 Se
+   Se2        1.0       0.666667      0.000000      0.481458     Biso  1.000000 Se
+   Se3        1.0       0.000000      0.666667      0.481458     Biso  1.000000 Se
+   Se4        1.0       0.333333      0.333333      0.367877     Biso  1.000000 Se
+   Se5        1.0       0.666667      0.000000      0.367877     Biso  1.000000 Se
+   Se6        1.0       0.000000      0.666667      0.367877     Biso  1.000000 Se
+   W1         1.0       0.166667      0.333333      0.593770     Biso  1.000000 W
+   W2         1.0       0.166667      0.833333      0.593770     Biso  1.000000 W
+   W3         1.0       0.666667      0.333333      0.593770     Biso  1.000000 W
+   W4         1.0       0.666667      0.833333      0.593770     Biso  1.000000 W
+   Te1        1.0       0.333333      0.166667      0.632123     Biso  1.000000 Te
+   Te2        1.0       0.333333      0.666667      0.632123     Biso  1.000000 Te
+   Te3        1.0       0.833333      0.166667      0.632123     Biso  1.000000 Te
+   Te4        1.0       0.833333      0.666667      0.632123     Biso  1.000000 Te
+   Te5        1.0       0.333333      0.166667      0.555416     Biso  1.000000 Te
+   Te6        1.0       0.333333      0.666667      0.555416     Biso  1.000000 Te
+   Te7        1.0       0.833333      0.166667      0.555416     Biso  1.000000 Te
+   Te8        1.0       0.833333      0.666667      0.555416     Biso  1.000000 Te

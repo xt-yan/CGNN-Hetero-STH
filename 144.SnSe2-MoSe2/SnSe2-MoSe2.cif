@@ -1,0 +1,51 @@
+#======================================================================
+# CRYSTAL DATA - SnSe2/MoSe2_A-stacking_heterostructure
+# Based on: Y. Feng et al., ACS Appl. Nano Mater. 6 (2023) 15795-15806
+#----------------------------------------------------------------------
+
+data_SnSe2_MoSe2
+
+_chemical_name_common                  'SnSe2/MoSe2_A-stacking_heterostructure'
+_cell_length_a                         6.65000
+_cell_length_b                         6.65000
+_cell_length_c                         30.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Mo1        1.0       0.166667      0.333333      0.389867     Biso  1.000000 Mo
+   Mo2        1.0       0.166667      0.833333      0.389867     Biso  1.000000 Mo
+   Mo3        1.0       0.666667      0.333333      0.389867     Biso  1.000000 Mo
+   Mo4        1.0       0.666667      0.833333      0.389867     Biso  1.000000 Mo
+   Se1        1.0       0.333333      0.166667      0.445308     Biso  1.000000 Se
+   Se2        1.0       0.333333      0.666667      0.445308     Biso  1.000000 Se
+   Se3        1.0       0.833333      0.166667      0.445308     Biso  1.000000 Se
+   Se4        1.0       0.833333      0.666667      0.445308     Biso  1.000000 Se
+   Se5        1.0       0.333333      0.166667      0.334425     Biso  1.000000 Se
+   Se6        1.0       0.333333      0.666667      0.334425     Biso  1.000000 Se
+   Se7        1.0       0.833333      0.166667      0.334425     Biso  1.000000 Se
+   Se8        1.0       0.833333      0.666667      0.334425     Biso  1.000000 Se
+   Sn1        1.0       0.000000      0.000000      0.613608     Biso  1.000000 Sn
+   Sn2        1.0       0.333333      0.666667      0.613608     Biso  1.000000 Sn
+   Sn3        1.0       0.666667      0.333333      0.613608     Biso  1.000000 Sn
+   Se9        1.0       0.333333      0.333333      0.665575     Biso  1.000000 Se
+   Se10       1.0       0.666667      0.000000      0.665575     Biso  1.000000 Se
+   Se11       1.0       0.000000      0.666667      0.665575     Biso  1.000000 Se
+   Se12       1.0       0.333333      0.000000      0.561641     Biso  1.000000 Se
+   Se13       1.0       0.666667      0.666667      0.561641     Biso  1.000000 Se
+   Se14       1.0       0.000000      0.333333      0.561641     Biso  1.000000 Se

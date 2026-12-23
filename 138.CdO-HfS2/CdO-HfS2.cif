@@ -1,0 +1,50 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'Cd Hf O  S '
+_cell_length_a                         7.280000
+_cell_length_b                         7.280000
+_cell_length_c                         25.992001
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      120.000000
+_cell_volume                           1192.979891
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_U_iso_or_equiv
+   _atom_site_type_symbol
+   Cd1        1.0    -0.000000     0.000000     0.615266    Uiso  ? Cd
+   Cd2        1.0     0.500000     0.500000     0.615266    Uiso  ? Cd
+   Cd3        1.0     0.500000     0.000000     0.615266    Uiso  ? Cd
+   Cd4        1.0     0.000000     0.500000     0.615266    Uiso  ? Cd
+   Hf1        1.0     0.000000     0.000000     0.442290    Uiso  ? Hf
+   Hf2        1.0     0.500000     0.000000     0.442290    Uiso  ? Hf
+   Hf3        1.0     0.500000     0.500000     0.442290    Uiso  ? Hf
+   Hf4        1.0     0.000000     0.500000     0.442290    Uiso  ? Hf
+   O1         1.0     0.666667     0.833333     0.615266    Uiso  ? O
+   O2         1.0     0.666667     0.333333     0.615266    Uiso  ? O
+   O3         1.0     0.166667     0.833333     0.615266    Uiso  ? O
+   O4         1.0     0.166667     0.333333     0.615266    Uiso  ? O
+   S1         1.0     0.666667     0.333333     0.499846    Uiso  ? S
+   S2         1.0     0.833333     0.166666     0.384734    Uiso  ? S
+   S3         1.0     0.166666     0.833333     0.499846    Uiso  ? S
+   S4         1.0     0.666667     0.833333     0.499846    Uiso  ? S
+   S5         1.0     0.833333     0.666667     0.384734    Uiso  ? S
+   S6         1.0     0.333333     0.166666     0.384734    Uiso  ? S
+   S7         1.0     0.166666     0.333333     0.499846    Uiso  ? S
+   S8         1.0     0.333333     0.666667     0.384734    Uiso  ? S
