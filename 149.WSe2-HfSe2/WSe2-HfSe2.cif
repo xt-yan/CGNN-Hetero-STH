@@ -1,0 +1,37 @@
+data_WSe2-HfSe2
+_audit_creation_method   'Reconstructed from DFT literature structural parameters'
+_cell_length_a           6.540000
+_cell_length_b           6.540000
+_cell_length_c           26.000000
+_cell_angle_alpha        90.0000
+_cell_angle_beta         90.0000
+_cell_angle_gamma        120.0000
+_symmetry_space_group_name_H-M   'P 1'
+_symmetry_Int_Tables_number      1
+loop_
+  _atom_site_label
+  _atom_site_type_symbol
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  Se1    Se     0.00000000   0.66666667   0.24663812
+  Se2    Se     0.00000000   0.33333333   0.36874649
+  Se3    Se     0.33333333   0.33333333   0.24663812
+  Hf1    Hf     0.00000000   0.00000000   0.30769231
+  Se4    Se     0.33333333   0.00000000   0.36874649
+  Hf2    Hf     0.33333333   0.66666667   0.30769231
+  Se5    Se     0.66666667   0.66666667   0.36874649
+  Se6    Se     0.66666667   0.00000000   0.24663812
+  Hf3    Hf     0.66666667   0.33333333   0.30769231
+  Se7    Se     0.33333333   0.50000000   0.49836188
+  W1     W      0.16666667   0.16666667   0.56321910
+  Se8    Se     0.33333333   0.50000000   0.62807633
+  Se9    Se     0.33333333   1.00000000   0.49836188
+  W2     W      0.16666667   0.66666667   0.56321910
+  Se10   Se     0.33333333   1.00000000   0.62807633
+  Se11   Se     0.83333333   0.50000000   0.49836188
+  W3     W      0.66666667   0.16666667   0.56321910
+  Se12   Se     0.83333333   0.50000000   0.62807633
+  Se13   Se     0.83333333   1.00000000   0.49836188
+  W4     W      0.66666667   0.66666667   0.56321910
+  Se14   Se     0.83333333   1.00000000   0.62807633

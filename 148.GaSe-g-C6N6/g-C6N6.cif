@@ -1,0 +1,28 @@
+data_g-C6N6
+_audit_creation_method   'Reconstructed from DFT literature structural parameters'
+_cell_length_a           7.110000
+_cell_length_b           7.110000
+_cell_length_c           25.000000
+_cell_angle_alpha        90.0000
+_cell_angle_beta         90.0000
+_cell_angle_gamma        120.0000
+_symmetry_space_group_name_H-M   'P 1'
+_symmetry_Int_Tables_number      1
+loop_
+  _atom_site_label
+  _atom_site_type_symbol
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  C1     C      0.21500000   0.00000000   0.36000000
+  C2     C      0.00000000   0.21500000   0.36000000
+  C3     C      0.78500000   0.78500000   0.36000000
+  N1     N      0.39000000   0.19500000   0.36000000
+  N2     N      0.19500000   0.39000000   0.36000000
+  N3     N      0.80500000   0.61000000   0.36000000
+  N4     N      0.61000000   0.80500000   0.36000000
+  N5     N      0.19500000   0.80500000   0.36000000
+  N6     N      0.80500000   0.19500000   0.36000000
+  C4     C      0.58500000   0.21500000   0.36000000
+  C5     C      0.21500000   0.58500000   0.36000000
+  C6     C      0.78500000   0.41500000   0.36000000
