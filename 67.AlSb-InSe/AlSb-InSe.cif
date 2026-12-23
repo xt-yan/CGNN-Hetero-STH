@@ -1,0 +1,52 @@
+#======================================================================
+# CRYSTAL DATA - AlSb/InSe_H1_heterojunction
+# Based on: Y. Sun et al., Chem. Phys. 576 (2024) 112087
+#----------------------------------------------------------------------
+
+data_AlSb_InSe
+
+_chemical_name_common                  'AlSb/InSe_H1_heterojunction'
+_cell_length_a                         7.89500
+_cell_length_b                         7.89500
+_cell_length_c                         30.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Al1        1.0       0.333333      0.333333      0.373864     Biso  1.000000 Al
+   Al2        1.0       0.666667      0.000000      0.373864     Biso  1.000000 Al
+   Al3        1.0       0.000000      0.666667      0.373864     Biso  1.000000 Al
+   Sb1        1.0       0.333333      0.000000      0.349661     Biso  1.000000 Sb
+   Sb2        1.0       0.666667      0.666667      0.349661     Biso  1.000000 Sb
+   Sb3        1.0       0.000000      0.333333      0.349661     Biso  1.000000 Sb
+   In1        1.0       0.166667      0.333333      0.605268     Biso  1.000000 In
+   In2        1.0       0.166667      0.833333      0.605268     Biso  1.000000 In
+   In3        1.0       0.666667      0.333333      0.605268     Biso  1.000000 In
+   In4        1.0       0.666667      0.833333      0.605268     Biso  1.000000 In
+   In5        1.0       0.166667      0.333333      0.512602     Biso  1.000000 In
+   In6        1.0       0.166667      0.833333      0.512602     Biso  1.000000 In
+   In7        1.0       0.666667      0.333333      0.512602     Biso  1.000000 In
+   In8        1.0       0.666667      0.833333      0.512602     Biso  1.000000 In
+   Se1        1.0       0.333333      0.166667      0.650339     Biso  1.000000 Se
+   Se2        1.0       0.333333      0.666667      0.650339     Biso  1.000000 Se
+   Se3        1.0       0.833333      0.166667      0.650339     Biso  1.000000 Se
+   Se4        1.0       0.833333      0.666667      0.650339     Biso  1.000000 Se
+   Se5        1.0       0.333333      0.166667      0.467531     Biso  1.000000 Se
+   Se6        1.0       0.333333      0.666667      0.467531     Biso  1.000000 Se
+   Se7        1.0       0.833333      0.166667      0.467531     Biso  1.000000 Se
+   Se8        1.0       0.833333      0.666667      0.467531     Biso  1.000000 Se
