@@ -1,0 +1,35 @@
+#======================================================================
+# CRYSTAL DATA - SiC-MoSe2_TypeA_heterostructure
+# Based on: H.U. Din et al., Phys. Chem. Chem. Phys. (2018) DOI:10.1039/C8CP03933J
+#----------------------------------------------------------------------
+
+data_SiC_MoSe2
+
+_chemical_name_common                  'SiC-MoSe2_TypeA_heterostructure'
+_cell_length_a                         3.19000
+_cell_length_b                         3.19000
+_cell_length_c                         27.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Si1        1.0       0.333333      0.666667      0.379445     Biso  1.000000 Si
+   C1         1.0       0.666667      0.333333      0.379445     Biso  1.000000 C
+   Mo1        1.0       0.666667      0.333333      0.556852     Biso  1.000000 Mo
+   Se1        1.0       0.333333      0.666667      0.620555     Biso  1.000000 Se
+   Se2        1.0       0.333333      0.666667      0.493149     Biso  1.000000 Se

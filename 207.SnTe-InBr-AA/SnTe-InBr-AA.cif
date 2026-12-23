@@ -1,0 +1,62 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'Br In Sn Te'
+_cell_length_a                         9.120000
+_cell_length_b                         9.280000
+_cell_length_c                         26.799999
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      90.000000
+_cell_volume                           2268.180322
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_U_iso_or_equiv
+   _atom_site_type_symbol
+   Br1        1.0     0.250000     0.175000     0.552239    Uiso  ? Br
+   Br2        1.0     0.750000     0.175000     0.552239    Uiso  ? Br
+   Br3        1.0     0.750000     0.675000     0.552239    Uiso  ? Br
+   Br4        1.0    -0.000000     0.925000     0.626866    Uiso  ? Br
+   Br5        1.0    -0.000000     0.425000     0.626866    Uiso  ? Br
+   Br6        1.0     0.500000     0.925000     0.626866    Uiso  ? Br
+   Br7        1.0     0.500000     0.425000     0.626866    Uiso  ? Br
+   Br8        1.0     0.250000     0.675000     0.552239    Uiso  ? Br
+   In1        1.0     0.250000     0.925000     0.567164    Uiso  ? In
+   In2        1.0     0.250000     0.425000     0.567164    Uiso  ? In
+   In3        1.0     0.750000     0.925000     0.567164    Uiso  ? In
+   In4        1.0     0.750000     0.425000     0.567164    Uiso  ? In
+   In5        1.0    -0.000000     0.175000     0.611940    Uiso  ? In
+   In6        1.0    -0.000000     0.675000     0.611940    Uiso  ? In
+   In7        1.0     0.500000     0.175000     0.611940    Uiso  ? In
+   In8        1.0     0.500000     0.675000     0.611940    Uiso  ? In
+   Sn1        1.0     0.250000     0.425000     0.440298    Uiso  ? Sn
+   Sn2        1.0     0.500000     0.675000     0.373134    Uiso  ? Sn
+   Sn3        1.0     0.500000     0.175000     0.373134    Uiso  ? Sn
+   Sn4        1.0     0.000000     0.675000     0.373134    Uiso  ? Sn
+   Sn5        1.0     0.000000     0.175000     0.373134    Uiso  ? Sn
+   Sn6        1.0     0.750000     0.925000     0.440298    Uiso  ? Sn
+   Sn7        1.0     0.750000     0.425000     0.440298    Uiso  ? Sn
+   Sn8        1.0     0.250000     0.925000     0.440298    Uiso  ? Sn
+   Te1        1.0     0.000000     0.825000     0.373134    Uiso  ? Te
+   Te2        1.0     0.000000     0.325000     0.373134    Uiso  ? Te
+   Te3        1.0     0.750000     0.575000     0.440298    Uiso  ? Te
+   Te4        1.0     0.750000     0.075000     0.440298    Uiso  ? Te
+   Te5        1.0     0.250000     0.575000     0.440298    Uiso  ? Te
+   Te6        1.0     0.250000     0.075000     0.440298    Uiso  ? Te
+   Te7        1.0     0.500000     0.325000     0.373134    Uiso  ? Te
+   Te8        1.0     0.500000     0.825000     0.373134    Uiso  ? Te
