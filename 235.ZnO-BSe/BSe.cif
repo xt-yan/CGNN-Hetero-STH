@@ -1,0 +1,34 @@
+#======================================================================
+# CRYSTAL DATA - BSe_monolayer_a3.245
+# Based on: K. Ren et al., J. Alloys Compd. 812 (2020) 152049
+#----------------------------------------------------------------------
+
+data_BSe
+
+_chemical_name_common                  'BSe_monolayer_a3.245'
+_cell_length_a                         3.24500
+_cell_length_b                         3.24500
+_cell_length_c                         24.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   B1         1.0       0.333333      0.666667      0.535687     Biso  1.000000 B
+   B2         1.0       0.333333      0.666667      0.464312     Biso  1.000000 B
+   Se1        1.0       0.666667      0.333333      0.575216     Biso  1.000000 Se
+   Se2        1.0       0.666667      0.333333      0.424784     Biso  1.000000 Se
