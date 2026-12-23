@@ -1,0 +1,44 @@
+#======================================================================
+# CRYSTAL DATA - g-C3N4_monolayer_a7.13
+# Based on: M. Ji et al., Int. J. Hydrogen Energy 127 (2025) 169-178
+#----------------------------------------------------------------------
+
+data_g_C3N4_monolayer
+
+_chemical_name_common                  'g-C3N4_monolayer_a7.13'
+_cell_length_a                         7.13000
+_cell_length_b                         7.13000
+_cell_length_c                         30.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   C1         1.0       0.238876      0.119438      0.500000     Biso  1.000000 C
+   C2         1.0       0.880562      0.119438      0.500000     Biso  1.000000 C
+   C3         1.0       0.880562      0.761124      0.500000     Biso  1.000000 C
+   C4         1.0       0.891777      0.445888      0.500000     Biso  1.000000 C
+   C5         1.0       0.554112      0.445888      0.500000     Biso  1.000000 C
+   C6         1.0       0.554112      0.108223      0.500000     Biso  1.000000 C
+   N1         1.0       0.000000      0.000000      0.500000     Biso  1.000000 N
+   N2         1.0       0.775828      0.545117      0.500000     Biso  1.000000 N
+   N3         1.0       0.454883      0.230712      0.500000     Biso  1.000000 N
+   N4         1.0       0.769288      0.224172      0.500000     Biso  1.000000 N
+   N5         1.0       0.775828      0.230712      0.500000     Biso  1.000000 N
+   N6         1.0       0.769288      0.545117      0.500000     Biso  1.000000 N
+   N7         1.0       0.454883      0.224172      0.500000     Biso  1.000000 N
+   N8         1.0       0.666667      0.333333      0.500000     Biso  1.000000 N

@@ -1,0 +1,37 @@
+#======================================================================
+# CRYSTAL DATA - GaS/PtS2_B1_heterojunction
+# Based on: D. Li et al., Appl. Surf. Sci. 707 (2025) 163646
+#----------------------------------------------------------------------
+
+data_GaS_PtS2_B1
+
+_chemical_name_common                  'GaS/PtS2_B1_heterojunction'
+_cell_length_a                         3.60000
+_cell_length_b                         3.60000
+_cell_length_c                         40.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Ga1        1.0       0.000000      0.000000      0.463500     Biso  1.000000 Ga
+   Ga2        1.0       0.000000      0.000000      0.401750     Biso  1.000000 Ga
+   S1         1.0       0.333333      0.666667      0.491446     Biso  1.000000 S
+   S2         1.0       0.333333      0.666667      0.373804     Biso  1.000000 S
+   Pt1        1.0       0.000000      0.000000      0.596196     Biso  1.000000 Pt
+   S3         1.0       0.333333      0.666667      0.626196     Biso  1.000000 S
+   S4         1.0       0.666667      0.333333      0.566196     Biso  1.000000 S

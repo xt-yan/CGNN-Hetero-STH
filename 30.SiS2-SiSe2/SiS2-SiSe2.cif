@@ -1,0 +1,36 @@
+#======================================================================
+# CRYSTAL DATA - SiS2/SiSe2_AA_heterojunction
+# Based on: S. Lv et al., Appl. Surf. Sci. 696 (2025) 162831
+#----------------------------------------------------------------------
+
+data_SiS2_SiSe2_AA
+
+_chemical_name_common                  'SiS2/SiSe2_AA_heterojunction'
+_cell_length_a                         3.48000
+_cell_length_b                         3.48000
+_cell_length_c                         30.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      90.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Si1        1.0       0.500000      0.500000      0.399388     Biso  1.000000 Si
+   S1         1.0       0.000000      0.500000      0.440914     Biso  1.000000 S
+   S2         1.0       0.500000      0.000000      0.357861     Biso  1.000000 S
+   Si2        1.0       0.500000      0.500000      0.593026     Biso  1.000000 Si
+   Se1        1.0       0.000000      0.500000      0.642139     Biso  1.000000 Se
+   Se2        1.0       0.500000      0.000000      0.543914     Biso  1.000000 Se

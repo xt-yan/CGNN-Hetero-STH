@@ -1,0 +1,33 @@
+#======================================================================
+# CRYSTAL DATA - HfS2_monolayer_1T_a3.64
+# Based on: D. Li et al., Appl. Surf. Sci. 707 (2025) 163646
+#----------------------------------------------------------------------
+
+data_HfS2_monolayer
+
+_chemical_name_common                  'HfS2_monolayer_1T_a3.64'
+_cell_length_a                         3.64000
+_cell_length_b                         3.64000
+_cell_length_c                         35.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Hf1        1.0       0.000000      0.000000      0.500000     Biso  1.000000 Hf
+   S1         1.0       0.333333      0.666667      0.541265     Biso  1.000000 S
+   S2         1.0       0.666667      0.333333      0.458735     Biso  1.000000 S
