@@ -1,0 +1,37 @@
+#======================================================================
+# CRYSTAL DATA - PtS2/BTe_PBD_heterojunction
+# Based on: Z. Jin et al., Molecular Catalysis 587 (2025) 115493
+#----------------------------------------------------------------------
+
+data_PtS2_BTe
+
+_chemical_name_common                  'PtS2/BTe_PBD_heterojunction'
+_cell_length_a                         3.56500
+_cell_length_b                         3.56500
+_cell_length_c                         25.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Pt1        1.0       0.000000      0.000000      0.636966     Biso  1.000000 Pt
+   S1         1.0       0.333333      0.666667      0.686340     Biso  1.000000 S
+   S2         1.0       0.666667      0.333333      0.587593     Biso  1.000000 S
+   B1         1.0       0.666667      0.333333      0.424406     Biso  1.000000 B
+   B2         1.0       0.666667      0.333333      0.355606     Biso  1.000000 B
+   Te1        1.0       0.333333      0.666667      0.466353     Biso  1.000000 Te
+   Te2        1.0       0.333333      0.666667      0.313660     Biso  1.000000 Te

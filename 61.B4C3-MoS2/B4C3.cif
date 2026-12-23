@@ -1,0 +1,37 @@
+#======================================================================
+# CRYSTAL DATA - B4C3_monolayer_a4.6902
+# Based on: Z. Cai et al., Molecular Catalysis 549 (2023) 113495
+#----------------------------------------------------------------------
+
+data_B4C3
+
+_chemical_name_common                  'B4C3_monolayer_a4.6902'
+_cell_length_a                         4.69020
+_cell_length_b                         4.69020
+_cell_length_c                         22.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   B1         1.0       0.000000      0.000000      0.520455     Biso  1.000000 B
+   B2         1.0       0.342000      0.000000      0.500000     Biso  1.000000 B
+   B3         1.0       0.000000      0.342000      0.500000     Biso  1.000000 B
+   B4         1.0       0.658000      0.658000      0.500000     Biso  1.000000 B
+   C1         1.0       0.684000      0.000000      0.500000     Biso  1.000000 C
+   C2         1.0       0.000000      0.684000      0.500000     Biso  1.000000 C
+   C3         1.0       0.316000      0.316000      0.500000     Biso  1.000000 C

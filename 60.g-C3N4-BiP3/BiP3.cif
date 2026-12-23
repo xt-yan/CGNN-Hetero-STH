@@ -1,0 +1,38 @@
+#======================================================================
+# CRYSTAL DATA - BiP3_monolayer_a7.14
+# Based on: X. Liu et al., Int. J. Hydrogen Energy 151 (2025) 150135
+#----------------------------------------------------------------------
+
+data_BiP3
+
+_chemical_name_common                  'BiP3_monolayer_a7.14'
+_cell_length_a                         7.14000
+_cell_length_b                         7.14000
+_cell_length_c                         33.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Bi1        1.0       0.666667      0.333333      0.546970     Biso  1.000000 Bi
+   Bi2        1.0       0.333333      0.666667      0.453030     Biso  1.000000 Bi
+   P1         1.0       0.166667      0.333333      0.517576     Biso  1.000000 P
+   P2         1.0       0.166667      0.833333      0.517576     Biso  1.000000 P
+   P3         1.0       0.666667      0.833333      0.517576     Biso  1.000000 P
+   P4         1.0       0.333333      0.166667      0.482424     Biso  1.000000 P
+   P5         1.0       0.833333      0.166667      0.482424     Biso  1.000000 P
+   P6         1.0       0.833333      0.666667      0.482424     Biso  1.000000 P

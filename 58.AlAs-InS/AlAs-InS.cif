@@ -1,0 +1,54 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'Al As In S '
+_cell_length_a                         8.080000
+_cell_length_b                         8.080000
+_cell_length_c                         29.000000
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      120.000000
+_cell_volume                           1639.650716
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_U_iso_or_equiv
+   _atom_site_type_symbol
+   Al1        1.0     0.669967     0.837459     0.613793    Uiso  ? Al
+   Al2        1.0     0.669967     0.334983     0.613793    Uiso  ? Al
+   Al3        1.0     0.167492     0.837459     0.613793    Uiso  ? Al
+   Al4        1.0     0.167492     0.334983     0.613793    Uiso  ? Al
+   As1        1.0     0.837459     0.669967     0.655172    Uiso  ? As
+   As2        1.0     0.334983     0.669967     0.655172    Uiso  ? As
+   As3        1.0     0.334983     0.167492     0.655172    Uiso  ? As
+   As4        1.0     0.837459     0.167492     0.655172    Uiso  ? As
+   In1        1.0     0.166667     0.333333     0.393103    Uiso  ? In
+   In2        1.0     0.666667     0.833333     0.462069    Uiso  ? In
+   In3        1.0     0.666667     0.333333     0.462069    Uiso  ? In
+   In4        1.0     0.166667     0.833333     0.462069    Uiso  ? In
+   In5        1.0     0.166667     0.333333     0.462069    Uiso  ? In
+   In6        1.0     0.666667     0.833333     0.393103    Uiso  ? In
+   In7        1.0     0.666667     0.333333     0.393103    Uiso  ? In
+   In8        1.0     0.166667     0.833333     0.393103    Uiso  ? In
+   S1         1.0     0.333333     0.666667     0.344828    Uiso  ? S
+   S2         1.0     0.833333     0.166667     0.344828    Uiso  ? S
+   S3         1.0     0.333333     0.166667     0.510345    Uiso  ? S
+   S4         1.0     0.333333     0.666667     0.510345    Uiso  ? S
+   S5         1.0     0.833333     0.166667     0.510345    Uiso  ? S
+   S6         1.0     0.833333     0.666667     0.510345    Uiso  ? S
+   S7         1.0     0.333333     0.166667     0.344828    Uiso  ? S
+   S8         1.0     0.833333     0.666667     0.344828    Uiso  ? S
