@@ -1,0 +1,47 @@
+#======================================================================
+# CRYSTAL DATA - BP/ZrS2_A1_heterojunction
+# Based on: W. Duan et al., Chem. Phys. 586 (2024) 112364
+#----------------------------------------------------------------------
+
+data_BP_ZrS2
+
+_chemical_name_common                  'BP/ZrS2_A1_heterojunction'
+_cell_length_a                         6.38800
+_cell_length_b                         6.38800
+_cell_length_c                         27.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   B1         1.0       0.166667      0.333333      0.382465     Biso  1.000000 B
+   B2         1.0       0.166667      0.833333      0.382465     Biso  1.000000 B
+   B3         1.0       0.666667      0.333333      0.382465     Biso  1.000000 B
+   B4         1.0       0.666667      0.833333      0.382465     Biso  1.000000 B
+   P1         1.0       0.333333      0.166667      0.382465     Biso  1.000000 P
+   P2         1.0       0.333333      0.666667      0.382465     Biso  1.000000 P
+   P3         1.0       0.833333      0.166667      0.382465     Biso  1.000000 P
+   P4         1.0       0.833333      0.666667      0.382465     Biso  1.000000 P
+   Zr1        1.0       0.000000      0.000000      0.563907     Biso  1.000000 Zr
+   Zr2        1.0       0.333333      0.666667      0.563907     Biso  1.000000 Zr
+   Zr3        1.0       0.666667      0.333333      0.563907     Biso  1.000000 Zr
+   S1         1.0       0.333333      0.333333      0.617535     Biso  1.000000 S
+   S2         1.0       0.666667      0.000000      0.617535     Biso  1.000000 S
+   S3         1.0       0.000000      0.666667      0.617535     Biso  1.000000 S
+   S4         1.0       0.333333      0.000000      0.510280     Biso  1.000000 S
+   S5         1.0       0.666667      0.666667      0.510280     Biso  1.000000 S
+   S6         1.0       0.000000      0.333333      0.510280     Biso  1.000000 S

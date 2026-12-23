@@ -1,0 +1,48 @@
+#======================================================================
+# CRYSTAL DATA - Arsenene/PtO2_H1_heterojunction
+# Based on: W. Luo et al., Catal. Sci. Technol. 14 (2024) 6085-6098
+#----------------------------------------------------------------------
+
+data_Arsenene_PtO2
+
+_chemical_name_common                  'Arsenene/PtO2_H1_heterojunction'
+_cell_length_a                         6.26000
+_cell_length_b                         6.26000
+_cell_length_c                         27.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   Pt1        1.0       0.000000      0.000000      0.420243     Biso  1.000000 Pt
+   Pt2        1.0       0.000000      0.500000      0.420243     Biso  1.000000 Pt
+   Pt3        1.0       0.500000      0.000000      0.420243     Biso  1.000000 Pt
+   Pt4        1.0       0.500000      0.500000      0.420243     Biso  1.000000 Pt
+   O1         1.0       0.166667      0.333333      0.457635     Biso  1.000000 O
+   O2         1.0       0.166667      0.833333      0.457635     Biso  1.000000 O
+   O3         1.0       0.666667      0.333333      0.457635     Biso  1.000000 O
+   O4         1.0       0.666667      0.833333      0.457635     Biso  1.000000 O
+   O5         1.0       0.333333      0.166667      0.382851     Biso  1.000000 O
+   O6         1.0       0.333333      0.666667      0.382851     Biso  1.000000 O
+   O7         1.0       0.833333      0.166667      0.382851     Biso  1.000000 O
+   O8         1.0       0.833333      0.666667      0.382851     Biso  1.000000 O
+   As1        1.0       0.333333      0.333333      0.617149     Biso  1.000000 As
+   As2        1.0       0.666667      0.000000      0.617149     Biso  1.000000 As
+   As3        1.0       0.000000      0.666667      0.617149     Biso  1.000000 As
+   As4        1.0       0.333333      0.000000      0.566153     Biso  1.000000 As
+   As5        1.0       0.666667      0.666667      0.566153     Biso  1.000000 As
+   As6        1.0       0.000000      0.333333      0.566153     Biso  1.000000 As
