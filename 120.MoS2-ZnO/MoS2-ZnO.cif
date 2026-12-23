@@ -1,0 +1,50 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'Mo O  S  Zn'
+_cell_length_a                         6.380000
+_cell_length_b                         6.380002
+_cell_length_c                         26.120001
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      119.999985
+_cell_volume                           920.757760
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_U_iso_or_equiv
+   _atom_site_type_symbol
+   Mo1        1.0     0.000000     0.000000     0.442573    Uiso  ? Mo
+   Mo2        1.0    -0.000000     0.500000     0.442573    Uiso  ? Mo
+   Mo3        1.0     0.500000     0.000000     0.442573    Uiso  ? Mo
+   Mo4        1.0     0.500000     0.500000     0.442573    Uiso  ? Mo
+   O1         1.0     1.000000     0.514106     0.617152    Uiso  ? O
+   O2         1.0     0.000000     0.000000     0.617152    Uiso  ? O
+   O3         1.0     0.514107     0.000000     0.617152    Uiso  ? O
+   O4         1.0     0.514106     0.514106     0.617152    Uiso  ? O
+   S1         1.0     0.166667     0.333333     0.382848    Uiso  ? S
+   S2         1.0     0.666667     0.333333     0.502297    Uiso  ? S
+   S3         1.0     0.666667     0.333333     0.382848    Uiso  ? S
+   S4         1.0     0.666667     0.833333     0.382848    Uiso  ? S
+   S5         1.0     0.166667     0.833333     0.502297    Uiso  ? S
+   S6         1.0     0.166667     0.333333     0.502297    Uiso  ? S
+   S7         1.0     0.666667     0.833333     0.502297    Uiso  ? S
+   S8         1.0     0.166667     0.833333     0.382848    Uiso  ? S
+   Zn1        1.0     0.828631     0.657262     0.617152    Uiso  ? Zn
+   Zn2        1.0     0.828631     0.171369     0.617152    Uiso  ? Zn
+   Zn3        1.0     0.342738     0.657262     0.617152    Uiso  ? Zn
+   Zn4        1.0     0.342738     0.171369     0.617152    Uiso  ? Zn

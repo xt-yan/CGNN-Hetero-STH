@@ -1,0 +1,37 @@
+#======================================================================
+# CRYSTAL DATA - SiI2/InTe_II_heterojunction
+# Based on: R. Yan et al., Solar Energy 293 (2025) 113487
+#----------------------------------------------------------------------
+
+data_SiI2_InTe
+
+_chemical_name_common                  'SiI2/InTe_II_heterojunction'
+_cell_length_a                         4.29800
+_cell_length_b                         4.29800
+_cell_length_c                         32.00000
+_cell_angle_alpha                      90.00000
+_cell_angle_beta                       90.00000
+_cell_angle_gamma                      120.00000
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   In1        1.0       0.000000      0.000000      0.451255     Biso  1.000000 In
+   In2        1.0       0.000000      0.000000      0.363380     Biso  1.000000 In
+   Te1        1.0       0.333333      0.666667      0.497487     Biso  1.000000 Te
+   Te2        1.0       0.333333      0.666667      0.317148     Biso  1.000000 Te
+   Si1        1.0       0.000000      0.000000      0.642998     Biso  1.000000 Si
+   I1         1.0       0.333333      0.666667      0.682852     Biso  1.000000 I
+   I2         1.0       0.666667      0.333333      0.603143     Biso  1.000000 I
